@@ -12,9 +12,8 @@ I combine programming fundamentals (**Python, C/C++, JavaScript**) with **AI Cod
 | Project | Highlights | Tech Stack |
 | :--- | :--- | :--- |
 | **[StudyWithChom](https://github.com/nguyenhoanganhjr2003-coder/studywithchom)** ([Live ↗](https://studywithchom.reus.id.vn/)) | Korean learning web platform with 10 Seoul textbooks (102 lessons, ~5,000 words), Teacher–Student classrooms, multi-format & live audio homework, automated pre-release tests | `HTML/CSS/JS` `Supabase` `Cloudflare` |
-| **[Portfolio Website](https://github.com/nguyenhoanganhjr2003-coder/portfolio)** ([Live ↗](https://nguyenhoanganhjr2003-coder.github.io/portfolio/)) | Minimalist monochrome AI Builder portfolio showcasing live web, mobile/Android, and AI projects | `HTML` `CSS` `JavaScript` `GitHub Pages` |
 | **[JetRacer AI Autonomous](https://github.com/nguyenhoanganhjr2003-coder/jetracer-ai-autonomous)** | Real-time lane-following autonomous car on NVIDIA Jetson Nano (ResNet-18 + OpenCV + PD control, TensorRT FP16 latency optimization & safety tests) | `Python` `PyTorch` `OpenCV` `Embedded Linux` |
-| **[Handwritten SVM Classifier](https://github.com/nguyenhoanganhjr2003-coder/handwritten-svm-classifier)** | Handwritten letter (A–Z) & digit (0–9) classification with Stratified K-Fold CV achieving **99.44% test accuracy** | `Python` `Scikit-learn` `NumPy` |
+| **[Portfolio Website](https://github.com/nguyenhoanganhjr2003-coder/portfolio)** ([Live ↗](https://nguyenhoanganhjr2003-coder.github.io/portfolio/)) | Minimalist monochrome AI Builder portfolio showcasing live web, mobile/Android, and AI projects | `HTML` `CSS` `JavaScript` `GitHub Pages` |
 
 ---
 
